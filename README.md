@@ -1,6 +1,6 @@
 import csv
 from pathlib import Path
-from collections import defaultdic
+from collections import defaultdict
 
 
 def analyze_folder(folder):
